@@ -5,7 +5,7 @@
 <rect x="1" y="1" width="358" height="1513" rx="11" fill="none" stroke="#2b313a"/>
 <text x="20" y="38" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="23" font-weight="700">GITHUB ACTIVITY</text>
 <text x="20" y="62" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">AUTO · GitHub GraphQL</text>
-<text x="20" y="85" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">Metrics changed · 2026-12-31 06:19 UTC</text>
+<text x="20" y="85" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">Metrics changed · 2026-12-31 19:50 UTC</text>
 <path d="M20 103H340" stroke="#252a31"/>
 <text x="20" y="135" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">GitHub since 2026</text>
 <text x="20" y="159" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">20 personal public repos</text>
@@ -16,32 +16,32 @@
 <rect x="20" y="280" width="320" height="14" rx="7" fill="#252a31"/>
 <clipPath id="mobile-lang-clip"><rect x="20" y="280" width="320" height="14" rx="7"/></clipPath>
 <g clip-path="url(#mobile-lang-clip)">
-<rect x="20.000" y="280" width="123.660" height="14" fill="#3178c6"/>
-<rect x="143.660" y="280" width="87.752" height="14" fill="#7355dd"/>
-<rect x="231.412" y="280" width="52.917" height="14" fill="#f1e05a"/>
-<rect x="284.329" y="280" width="17.055" height="14" fill="#000080"/>
-<rect x="301.384" y="280" width="16.665" height="14" fill="#3572A5"/>
-<rect x="318.049" y="280" width="14.929" height="14" fill="#02f88c"/>
-<rect x="332.978" y="280" width="3.370" height="14" fill="#663399"/>
-<rect x="336.348" y="280" width="2.722" height="14" fill="#012456"/>
-<rect x="339.070" y="280" width="0.930" height="14" fill="#e34c26"/>
+<rect x="20.000" y="280" width="123.258" height="14" fill="#3178c6"/>
+<rect x="143.258" y="280" width="87.467" height="14" fill="#7355dd"/>
+<rect x="230.725" y="280" width="52.745" height="14" fill="#f1e05a"/>
+<rect x="283.470" y="280" width="18.039" height="14" fill="#000080"/>
+<rect x="301.510" y="280" width="16.611" height="14" fill="#3572A5"/>
+<rect x="318.121" y="280" width="14.880" height="14" fill="#02f88c"/>
+<rect x="333.001" y="280" width="3.359" height="14" fill="#663399"/>
+<rect x="336.360" y="280" width="2.713" height="14" fill="#012456"/>
+<rect x="339.073" y="280" width="0.927" height="14" fill="#e34c26"/>
 </g>
 <rect x="20" y="302" width="11" height="11" rx="3" fill="#3178c6"/>
 <text x="37" y="314" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">TypeScript 39%</text>
 <rect x="186" y="302" width="11" height="11" rx="3" fill="#7355dd"/>
 <text x="203" y="314" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">C# 27%</text>
 <rect x="20" y="332" width="11" height="11" rx="3" fill="#f1e05a"/>
-<text x="37" y="344" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">JavaScript 17%</text>
+<text x="37" y="344" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">JavaScript 16%</text>
 <rect x="186" y="332" width="11" height="11" rx="3" fill="#000080"/>
-<text x="203" y="344" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">Lua 5.3%</text>
+<text x="203" y="344" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">Lua 5.6%</text>
 <rect x="20" y="362" width="11" height="11" rx="3" fill="#3572A5"/>
 <text x="37" y="374" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">Python 5.2%</text>
 <rect x="186" y="362" width="11" height="11" rx="3" fill="#02f88c"/>
 <text x="203" y="374" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">Ada 4.7%</text>
 <rect x="20" y="392" width="11" height="11" rx="3" fill="#663399"/>
-<text x="37" y="404" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">CSS 1.1%</text>
+<text x="37" y="404" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">CSS 1.0%</text>
 <rect x="186" y="392" width="11" height="11" rx="3" fill="#012456"/>
-<text x="203" y="404" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">PowerShell 0.9%</text>
+<text x="203" y="404" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">PowerShell 0.8%</text>
 <rect x="20" y="422" width="11" height="11" rx="3" fill="#e34c26"/>
 <text x="37" y="434" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15">HTML 0.3%</text>
 <path d="M20 482H340" stroke="#252a31"/>
@@ -76,15 +76,15 @@
 <text x="261" y="815" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" text-anchor="middle">10</text>
 <rect x="280" y="785.1" width="14" height="9.9" rx="3" fill="#67e480"/>
 <text x="287" y="815" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" text-anchor="middle">11</text>
-<rect x="306" y="787.0" width="14" height="8.0" rx="3" fill="#67e480"/>
+<rect x="306" y="786.5" width="14" height="8.5" rx="3" fill="#67e480"/>
 <text x="313" y="815" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" text-anchor="middle">12</text>
-<text x="20" y="857" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">726 contributions</text>
-<text x="20" y="882" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">424 commits</text>
+<text x="20" y="857" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">733 contributions</text>
+<text x="20" y="882" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">431 commits</text>
 <text x="20" y="907" fill="#cbd3dd" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">219 PRs</text>
 <path d="M20 925H340" stroke="#252a31"/>
 <text x="20" y="963" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700">LAST 30 DAYS</text>
-<text x="20" y="988" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">42 contributions</text>
-<text x="20" y="1013" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">14 active days</text>
+<text x="20" y="988" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">49 contributions</text>
+<text x="20" y="1013" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">15 active days</text>
 <text x="20" y="1038" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16">best day 7 on 2026-12-03</text>
 <path d="M20 1056H340" stroke="#252a31"/>
 <text x="20" y="1094" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700">PORTFOLIO · PUBLIC</text>
@@ -96,7 +96,7 @@
 <path d="M20 1237H340" stroke="#252a31"/>
 <text x="20" y="1275" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="700">RECENT ORIGINAL PROJECTS</text>
 <text x="20" y="1304" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">FS25_SmartVRAM</text>
-<text x="20" y="1324" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">Last push: 2026-12-30</text>
+<text x="20" y="1324" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">Last push: 2026-12-31</text>
 <text x="20" y="1353" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">PLLDN-Programming-Language-Licensi…</text>
 <text x="20" y="1373" fill="#8e99a8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14">Last push: 2026-12-26</text>
 <text x="20" y="1402" fill="#f4f7fa" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600">ProsodieBench</text>
